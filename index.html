@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Concert recordings · Polyband Zürich</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&amp;family=Playfair+Display:wght@700&amp;display=swap" media="print" onload="this.media='all'">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="./"><img src="logo.png" alt="">POLYBAND</a>
+      <a class="outside" href="https://polyband.ch/">polyband.ch <i data-icon="external"></i></a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <p id="status" role="status">Loading recordings…</p>
+    <div id="concerts"></div>
+    <footer>Recordings hosted on <a id="share">ETH Polybox <i data-icon="external"></i></a></footer>
+  </main>
+  <template id="concert">
+    <article>
+      <h1></h1>
+      <div class="meta"></div>
+      <div class="media">
+        <div class="heading">
+          <div class="tabs" role="tablist" aria-label="Recording type">
+            <button role="tab">Video</button>
+            <button role="tab">Audio</button>
+          </div>
+          <div class="parts"></div>
+          <span class="count" hidden></span>
+        </div>
+        <section class="films" role="tabpanel">
+          <div class="screen">
+            <video playsinline preload="metadata"></video>
+            <button class="big round" aria-label="Play video"><i data-icon="play"></i></button>
+            <div class="tools">
+              <div class="timeline">
+                <input aria-label="Seek video" type="range" min="0" value="0" step="any">
+                <div class="markers"></div>
+              </div>
+              <div class="controls">
+                <button class="toggle"></button>
+                <span class="time"></span>
+                <button class="mute"></button>
+                <select aria-label="Playback speed">
+                  <option>0.5×</option><option>0.75×</option><option selected>1×</option>
+                  <option>1.25×</option><option>1.5×</option><option>1.75×</option><option>2×</option>
+                </select>
+                <a class="download" aria-label="Download video" title="Download video"><i data-icon="download"></i></a>
+                <button class="full" aria-label="Fullscreen"><i data-icon="full"></i></button>
+              </div>
+            </div>
+          </div>
+          <p role="alert" hidden></p>
+          <details><summary><i data-icon="list"></i>Chapters <span></span><i data-icon="down"></i></summary>
+            <div class="chapters"></div>
+          </details>
+        </section>
+        <section class="songs" role="tabpanel" hidden>
+          <div class="tracks"></div>
+        </section>
+      </div>
+    </article>
+  </template>
+  <aside hidden aria-label="Music player">
+    <audio preload="none"></audio>
+    <p role="alert" hidden></p>
+    <div class="wrap deck">
+      <div class="now"><img alt=""><div><strong></strong><span></span></div></div>
+      <div class="transport">
+        <div class="controls">
+          <button id="shuffle" aria-label="Shuffle" aria-pressed="false"><i data-icon="shuffle"></i></button>
+          <button id="prev" aria-label="Previous track"><i data-icon="prev"></i></button>
+          <button class="toggle round"></button>
+          <button id="next" aria-label="Next track"><i data-icon="next"></i></button>
+          <button id="repeat" aria-label="Repeat playlist" aria-pressed="false"><i data-icon="repeat"></i></button>
+        </div>
+        <div class="progress"><span></span><input aria-label="Seek audio" type="range" min="0" value="0" step="any"><span></span></div>
+      </div>
+      <div class="controls sound">
+        <button class="mute"></button>
+        <input aria-label="Volume" type="range" min="0" max="1" step="0.01" value="1">
+        <a class="download" aria-label="Download track" title="Download track"><i data-icon="download"></i></a>
+      </div>
+    </div>
+  </aside>
+</body>
+</html>

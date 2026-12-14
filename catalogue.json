@@ -1,0 +1,258 @@
+[
+  {
+    "path": "PiC_december_2026/PiC_part_1.MOV",
+    "kind": "video",
+    "title": "PiC part 1",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/PiC_part_1.MOV",
+    "size": 1508693598,
+    "etag": "c27b4dde3e9d9d07dfaa81b1ec69c52d",
+    "chapters": [
+      {
+        "start": 1.62,
+        "title": "Beauty And The Beast"
+      },
+      {
+        "start": 341.924,
+        "title": "Highlights From Dreamgirls"
+      },
+      {
+        "start": 710.596,
+        "title": "Willow Weep For Me"
+      },
+      {
+        "start": 1069.862,
+        "title": "Almost Like Being In Love"
+      },
+      {
+        "start": 1247.669,
+        "title": "Seven Steps To Heaven"
+      },
+      {
+        "start": 1650.688,
+        "title": "All The Things You Are"
+      },
+      {
+        "start": 1883.671,
+        "title": "Some Day My Prince"
+      },
+      {
+        "start": 2069.552,
+        "title": "Something's Gotta Give"
+      },
+      {
+        "start": 2447.997,
+        "title": "I Just Can’t Wait To Be King"
+      }
+    ],
+    "duration": 2849.137
+  },
+  {
+    "path": "PiC_december_2026/PiC_part_2.MOV",
+    "kind": "video",
+    "title": "PiC part 2",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/PiC_part_2.MOV",
+    "size": 1504561318,
+    "etag": "5b3166fe59331f5ef317bbfd2ab03457",
+    "chapters": [
+      {
+        "start": 1.408,
+        "title": "Mueva Los Huesos"
+      },
+      {
+        "start": 392.836,
+        "title": "Smooth"
+      },
+      {
+        "start": 579.732,
+        "title": "The Look of Love"
+      },
+      {
+        "start": 818.867,
+        "title": "I like It Like That"
+      },
+      {
+        "start": 1179.397,
+        "title": "The Hip-Hop Bop Stop"
+      },
+      {
+        "start": 1577.613,
+        "title": "Basie Straight Ahead"
+      },
+      {
+        "start": 1825.262,
+        "title": "You're The Top"
+      },
+      {
+        "start": 2277.524,
+        "title": "Blue Skies"
+      },
+      {
+        "start": 2472.197,
+        "title": "Heartland"
+      }
+    ],
+    "duration": 2840.388
+  },
+  {
+    "path": "PiC_december_2026/mp3/All The Things You Are.mp3",
+    "kind": "audio",
+    "title": "All The Things You Are",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/All%20The%20Things%20You%20Are.mp3",
+    "size": 7730880,
+    "etag": "c19db60aefb06b9675e16f538ca2f23f",
+    "duration": 193.248
+  },
+  {
+    "path": "PiC_december_2026/mp3/Almost Like Being In Love.mp3",
+    "kind": "audio",
+    "title": "Almost Like Being In Love",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/Almost%20Like%20Being%20In%20Love.mp3",
+    "size": 6000000,
+    "etag": "6e356d1b6b00987058b800b36a7cec24",
+    "duration": 149.976
+  },
+  {
+    "path": "PiC_december_2026/mp3/Basie Straight Ahead.mp3",
+    "kind": "audio",
+    "title": "Basie Straight Ahead",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/Basie%20Straight%20Ahead.mp3",
+    "size": 8940480,
+    "etag": "7d22c99c2f384e2984238f6088b23eaf",
+    "duration": 223.488
+  },
+  {
+    "path": "PiC_december_2026/mp3/Beauty And The Beast.mp3",
+    "kind": "audio",
+    "title": "Beauty And The Beast",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/Beauty%20And%20The%20Beast.mp3",
+    "size": 12782400,
+    "etag": "a2eec20b651ca172afdb5cdeaf0625ba",
+    "duration": 319.536
+  },
+  {
+    "path": "PiC_december_2026/mp3/Blue Skies.mp3",
+    "kind": "audio",
+    "title": "Blue Skies",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/Blue%20Skies.mp3",
+    "size": 4774080,
+    "etag": "773c98cc1501747e0ad359f54c5738d8",
+    "duration": 119.328
+  },
+  {
+    "path": "PiC_december_2026/mp3/Heartland.mp3",
+    "kind": "audio",
+    "title": "Heartland",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/Heartland.mp3",
+    "size": 13867200,
+    "etag": "c5de928b77b5c8bcd11ddaec56d9dbd2",
+    "duration": 346.656
+  },
+  {
+    "path": "PiC_december_2026/mp3/Highlights From Dreamgirls.mp3",
+    "kind": "audio",
+    "title": "Highlights From Dreamgirls",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/Highlights%20From%20Dreamgirls.mp3",
+    "size": 10654080,
+    "etag": "d8db793ce0173462140212f409aa2c92",
+    "duration": 266.328
+  },
+  {
+    "path": "PiC_december_2026/mp3/I Just Can’t Wait To Be King.mp3",
+    "kind": "audio",
+    "title": "I Just Can’t Wait To Be King",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/I%20Just%20Can%E2%80%99t%20Wait%20To%20Be%20King.mp3",
+    "size": 15710400,
+    "etag": "8001878195b3eddcbfd12534429fb641",
+    "duration": 392.736
+  },
+  {
+    "path": "PiC_december_2026/mp3/I like It Like That.mp3",
+    "kind": "audio",
+    "title": "I like It Like That",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/I%20like%20It%20Like%20That.mp3",
+    "size": 7301760,
+    "etag": "d7cd2837fcd8aedb4581290b59395166",
+    "duration": 182.52
+  },
+  {
+    "path": "PiC_december_2026/mp3/Mueva Los Huesos.mp3",
+    "kind": "audio",
+    "title": "Mueva Los Huesos",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/Mueva%20Los%20Huesos.mp3",
+    "size": 10823040,
+    "etag": "9d96b512abc07bd3cd3c39ce63c566e8",
+    "duration": 270.552
+  },
+  {
+    "path": "PiC_december_2026/mp3/Seven Steps To Heaven.mp3",
+    "kind": "audio",
+    "title": "Seven Steps To Heaven",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/Seven%20Steps%20To%20Heaven.mp3",
+    "size": 11256000,
+    "etag": "4f69d6f6e20427679c7036d0d1079c77",
+    "duration": 281.376
+  },
+  {
+    "path": "PiC_december_2026/mp3/Smooth.mp3",
+    "kind": "audio",
+    "title": "Smooth",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/Smooth.mp3",
+    "size": 5859840,
+    "etag": "a3aa1e886884777d2bcce13ad5506ddf",
+    "duration": 146.472
+  },
+  {
+    "path": "PiC_december_2026/mp3/Some Day My Prince.mp3",
+    "kind": "audio",
+    "title": "Some Day My Prince",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/Some%20Day%20My%20Prince.mp3",
+    "size": 6413760,
+    "etag": "6c28a8315b83362270a0de690e88386c",
+    "duration": 160.32
+  },
+  {
+    "path": "PiC_december_2026/mp3/Something's Gotta Give.mp3",
+    "kind": "audio",
+    "title": "Something's Gotta Give",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/Something%27s%20Gotta%20Give.mp3",
+    "size": 8071680,
+    "etag": "0d0ad227b8f3ac9e74fbf3e2b58377b2",
+    "duration": 201.768
+  },
+  {
+    "path": "PiC_december_2026/mp3/The Hip-Hop Bop Stop.mp3",
+    "kind": "audio",
+    "title": "The Hip-Hop Bop Stop",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/The%20Hip-Hop%20Bop%20Stop.mp3",
+    "size": 14458560,
+    "etag": "497a569164373dd8b1a6e39779288897",
+    "duration": 361.44
+  },
+  {
+    "path": "PiC_december_2026/mp3/The Look of Love.mp3",
+    "kind": "audio",
+    "title": "The Look of Love",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/The%20Look%20of%20Love.mp3",
+    "size": 8737920,
+    "etag": "cfb6a169af6d1be7931cb01b8e859573",
+    "duration": 218.424
+  },
+  {
+    "path": "PiC_december_2026/mp3/Willow Weep For Me.mp3",
+    "kind": "audio",
+    "title": "Willow Weep For Me",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/Willow%20Weep%20For%20Me.mp3",
+    "size": 13505280,
+    "etag": "47bd006bb420eaf28f46b3d6749e8736",
+    "duration": 337.608
+  },
+  {
+    "path": "PiC_december_2026/mp3/You're The Top.mp3",
+    "kind": "audio",
+    "title": "You're The Top",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/mp3/You%27re%20The%20Top.mp3",
+    "size": 4925760,
+    "etag": "2460ecbeb4d8cb46506997c33f2e4970",
+    "duration": 123.12
+  }
+]

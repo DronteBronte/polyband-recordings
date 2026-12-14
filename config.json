@@ -1,0 +1,16 @@
+{
+  "share": "ATMDGogqYQ8Ft9B",
+  "artist": "Polyband Zürich",
+  "artwork": "band.jpg",
+  "concerts": {
+    "PiC_december_2026": {
+      "title": "Polyband in Concert",
+      "date": "12 December 2026",
+      "venue": "ETH CAB F21, Zürich"
+    }
+  },
+  "files": {
+    "PiC_december_2026/PiC_part_1.MOV": { "title": "Part 1" },
+    "PiC_december_2026/PiC_part_2.MOV": { "title": "Part 2" }
+  }
+}
