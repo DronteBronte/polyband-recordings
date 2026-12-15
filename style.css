@@ -26,9 +26,9 @@ h1 { font-size:clamp(32px,5vw,60px); letter-spacing:-.022em }
 .meta span { gap:9px }
 .meta svg { width:17px; height:17px; flex:none; color:var(--accent) }
 #status { margin:36px 0; color:var(--dim) }
-#concerts > h1 { position:relative; isolation:isolate; padding:clamp(40px,5vw,72px) 0; font-size:clamp(46px,7vw,84px); border-bottom:1px solid var(--line) }
+#concerts > h1 { position:relative; isolation:isolate; padding:clamp(40px,5vw,72px) 0; font-size:clamp(46px,7vw,84px); border-bottom:1px solid var(--line);  overflow:hidden}
 #concerts > h1::after { content:"."; color:var(--red) }
-#concerts > h1::before { content:""; position:absolute; z-index:-1; inset:0 0 0 26%; background:linear-gradient(90deg,var(--ink) 4%,transparent 66%),url(band.jpg) center 58% / cover; opacity:.78 }
+#concerts > h1::before { content:""; position:absolute; z-index:-1; inset:0 0 0 26%; transform:translateX(5%); background:linear-gradient(90deg,var(--ink) 4%,transparent 66%),url(band.jpg) center 58% / cover; opacity:.78 }
 .card { display:grid; grid-template-columns:minmax(0,1fr) clamp(96px,20%,180px); align-items:center; gap:clamp(16px,3vw,36px); padding:clamp(22px,2.5vw,30px) 0; border-bottom:1px solid var(--line) }
 .card video { height:auto; aspect-ratio:16/9; object-fit:cover; border-radius:6px; pointer-events:none; background:var(--panel) }
 .card h2 { font-size:clamp(22px,3.2vw,38px) }

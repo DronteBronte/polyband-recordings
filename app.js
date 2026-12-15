@@ -432,7 +432,7 @@ function render(config, catalogue) {
 }
 
 async function json(name) {
-  const response = await fetch(name);
+  const response = await fetch(name, { cache: 'no-store' });
   if (!response.ok) throw Error(name);
   return response.json();
 }
