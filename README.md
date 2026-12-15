@@ -16,6 +16,16 @@ From this folder run `python -m http.server 8000 --bind 127.0.0.1` and open <htt
 
 ## Organize recordings
 
+To set concert details in Polybox, put a UTF-8 file named `info.txt` directly inside the concert folder (for example, `FLIK/info.txt`). The next sync picks up changes automatically.
+
+```text
+Title: FLIK
+Date: 15 October 2026
+Venue: ETH Zürich
+```
+
+Each field is optional and overrides the corresponding value in `config.json`. Missing or blank fields keep their defaults. Unknown keys and lines without a colon are ignored. Files larger than 16 KiB are ignored. A folder needs at least one recording to appear.
+
 Each top-level folder is a concert. All its nested audio and video files belong to that concert. Files directly in the share root form a separate Recordings section. Use zero-padded part numbers for filename sorting. Audio titles matching chapter names follow the set list. Other tracks follow in path order.
 
 Edit **config.json** for the share token, default artist, audio artwork, concert details and optional overrides. **catalogue.json** is generated and replaced on sync. It holds the discovered relative paths, direct URLs, titles, sizes, ETags and available durations and chapters. The browser merges overrides by exact relative path, including case. Renamed files appear automatically with generated defaults. Old overrides have no effect until a matching path exists.

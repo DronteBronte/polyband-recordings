@@ -42,7 +42,9 @@ def discover(token, folder=''):
         ext = PurePosixPath(path).suffix[1:].lower()
         mime = item.findtext('.//{DAV:}getcontenttype', '').split('/')[0]
         kind = 'video' if ext in VIDEO else 'audio' if ext in AUDIO else mime
-        if kind not in ('video', 'audio'):
+        if folder.count('/') == 1 and path == folder + 'info.txt':
+            kind = 'info'
+        elif kind not in ('video', 'audio'):
             continue
         yield dict(path=path, kind=kind, title=PurePosixPath(path).stem.replace('_', ' '),
                    url=f'{HOST}/public.php/dav/files/{token}/{quote(path)}',
@@ -93,6 +95,18 @@ def chapters(data):
 
 
 def metadata(file):
+    if file['kind'] == 'info':
+        with urlopen(file['url'], timeout=35) as response:
+            text = response.read(16385)
+        if len(text) > 16384:
+            raise ValueError('info.txt exceeds 16 KiB')
+        details = {}
+        for line in text.decode('utf-8-sig').splitlines():
+            key, _, value = line.partition(':')
+            key = key.strip().lower()
+            if key in ('title', 'date', 'venue') and value.strip():
+                details[key] = value.strip()
+        return dict(details=details)
     ext = PurePosixPath(file['path']).suffix.lower()
     if file['size'] < 262144:
         return {}
@@ -163,7 +177,7 @@ def main():
     temp = target.with_suffix('.tmp')
     temp.write_text(json.dumps(records, ensure_ascii=False, indent=2) + '\n', 'utf8', newline='\n')
     temp.replace(target)
-    print(f'{len(records)} recordings, {sum(len(f.get("chapters", [])) for f in records)} chapters')
+    print(f'{len(records)} catalogue entries, {sum(len(f.get("chapters", [])) for f in records)} chapters')
 
 
 if __name__ == '__main__':

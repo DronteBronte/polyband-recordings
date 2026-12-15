@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Concert recordings · Polyband Zürich</title>
   <link rel="icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&amp;family=Playfair+Display:wght@700&amp;display=swap" media="print" onload="this.media='all'">
   <script defer src="app.js"></script>
@@ -14,14 +15,21 @@
   <header>
     <nav class="wrap">
       <a class="brand" href="./"><img src="logo.png" alt="">POLYBAND</a>
+      <a class="back" href="./" hidden><i data-icon="back"></i>All concerts</a>
       <a class="outside" href="https://polyband.ch/">polyband.ch <i data-icon="external"></i></a>
     </nav>
   </header>
   <main class="wrap">
-    <p id="status" role="status">Loading recordings…</p>
     <div id="concerts"></div>
-    <footer>Recordings hosted on <a id="share">ETH Polybox <i data-icon="external"></i></a></footer>
+    <p id="status" role="status">Loading recordings…</p>
+    <footer hidden>Recordings hosted on <a id="share">ETH Polybox <i data-icon="external"></i></a></footer>
   </main>
+  <template id="card">
+    <a class="card">
+      <div><h2></h2><div class="meta"><span><i data-icon="date"></i><time></time></span></div></div>
+      <video muted playsinline preload="metadata" aria-hidden="true"></video>
+    </a>
+  </template>
   <template id="concert">
     <article>
       <h1></h1>
@@ -32,7 +40,7 @@
             <button role="tab">Video</button>
             <button role="tab">Audio</button>
           </div>
-          <div class="parts"></div>
+          <div class="parts" role="group" aria-label="Video parts"></div>
           <span class="count" hidden></span>
         </div>
         <section class="films" role="tabpanel">
@@ -72,7 +80,7 @@
     <audio preload="none"></audio>
     <p role="alert" hidden></p>
     <div class="wrap deck">
-      <div class="now"><img alt=""><div><strong></strong><span></span></div></div>
+      <div class="now"><img src="band.jpg" alt=""><div aria-live="polite" aria-atomic="true"><strong></strong><span></span></div></div>
       <div class="transport">
         <div class="controls">
           <button id="shuffle" aria-label="Shuffle" aria-pressed="false"><i data-icon="shuffle"></i></button>

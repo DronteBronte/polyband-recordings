@@ -33,7 +33,15 @@ function paint(input) {
   input.style.setProperty('--fill', (100 * input.value / input.max || 0) + '%');
 }
 
-// Audio waits for playback. Visible videos also load their opening frame.
+// Request a frame only for visible videos, including archive thumbnails.
+const previews = new IntersectionObserver(entries => {
+  for (const { target, isIntersecting } of entries) {
+    if (!isIntersecting) continue;
+    previews.unobserve(target);
+    if (!target.hasAttribute('src')) target.src = target.dataset.url + '#t=0.1';
+  }
+});
+
 function player(root, media) {
   const video = media !== audio;
   const toggle = $('.toggle', root);
@@ -55,21 +63,37 @@ function player(root, media) {
       $('.markers', root).hidden = !total;
       $('.time', root).textContent = time(now) + ' / ' + time(total);
       const index = file.chapters.findLastIndex(c => c.start <= now);
-      all('.markers button, .chapters button', root).forEach(btn => {
-        btn.classList.toggle('current', Number(btn.dataset.index) === index);
-        if (total) btn.style.setProperty('--position', (100 * btn.dataset.start / total) + '%');
-      });
+      all('.markers button, .chapters button', root).forEach(btn =>
+        btn.classList.toggle('current', Number(btn.dataset.index) === index));
     } else {
       $('.progress span').textContent = time(now);
       $('.progress span:last-child').textContent = time(total);
     }
   }
 
+  function positionChapters() {
+    const total = duration();
+    const chapters = all('.chapters button', root);
+    let count = 0;
+    all('.markers button', root).forEach((marker, i) => {
+      const start = file.chapters[i].start;
+      marker.hidden = chapters[i].hidden = !!total && start > total;
+      if (marker.hidden) return;
+      count++;
+      if (total) marker.style.setProperty('--position', (100 * start / total) + '%');
+    });
+    $('details', root).hidden = !count;
+    $('summary span', root).textContent = count;
+  }
+
   function state() {
     const paused = media.paused;
     icon(toggle, paused ? 'play' : 'pause', (paused ? 'Play ' : 'Pause ') + (video ? 'video' : 'audio'));
     if (video) $('.big', root).hidden = !paused;
-    else if (file) icon(file.button.firstChild, paused ? 'play' : 'pause');
+    else if (file) {
+      icon(file.button.firstChild, paused ? 'play' : 'pause');
+      file.button.setAttribute('aria-label', (paused ? 'Play ' : 'Pause ') + file.title);
+    }
   }
 
   function failure() {
@@ -92,6 +116,7 @@ function player(root, media) {
     pending = null;
     alert.hidden = true;
     $('.download', root).href = file.url;
+    if (video) positionChapters();
     state();
     update();
   }
@@ -129,7 +154,12 @@ function player(root, media) {
     pending = null;
     update();
   };
-  media.ontimeupdate = media.ondurationchange = update;
+  media.ontimeupdate = update;
+  media.ondurationchange = () => {
+    if (video) positionChapters();
+    else if (Number.isFinite(media.duration)) file.button.lastChild.textContent = time(media.duration);
+    update();
+  };
   seek.oninput = () => {
     if (media.readyState) media.currentTime = Number(seek.value);
     else pending = Number(seek.value);
@@ -172,13 +202,6 @@ function films(root, files) {
   const parts = $('.parts', root.parentElement);
   const markers = $('.markers', root);
   const list = $('.chapters', root);
-  // A tiny media fragment prompts Safari to display the first frame too.
-  const preview = new IntersectionObserver(([entry]) => {
-    if (entry.isIntersecting && !video.hasAttribute('src')) {
-      video.src = video.dataset.url + '#t=0.001';
-      preview.disconnect();
-    }
-  });
   $('.big', root).onclick = video.onclick = control.toggle.onclick;
   $('select', root).onchange = event => video.playbackRate = parseFloat(event.target.value);
   $('.full', root).onclick = async () => {
@@ -190,18 +213,14 @@ function films(root, files) {
   };
   function choose(file, part) {
     for (const button of parts.children) button.setAttribute('aria-pressed', button === part);
-    preview.disconnect();
     video.dataset.url = file.url;
     video.setAttribute('aria-label', file.title);
     markers.replaceChildren();
     list.replaceChildren();
-    $('details', root).hidden = !file.chapters.length;
-    $('summary span', root).textContent = file.chapters.length;
     file.chapters.forEach(({ start, title }, index) => {
       const label = time(start) + '  ' + title;
       for (const parent of [markers, list]) {
         const button = make('button');
-        button.dataset.start = start;
         button.dataset.index = index;
         button.setAttribute('aria-label', label);
         if (parent === markers) button.append(make('span', label));
@@ -211,7 +230,7 @@ function films(root, files) {
       }
     });
     control.select(file);
-    preview.observe(video);
+    previews.observe(video);
   }
   files.forEach((file, i) => {
     const button = make('button', file.title);
@@ -239,6 +258,7 @@ function queue() {
 function loadTrack(file, tracks, autoplay = true) {
   if (current) {
     current.button.removeAttribute('aria-current');
+    current.button.setAttribute('aria-label', 'Play ' + current.title);
     current.button.firstChild.textContent = two(playlist.indexOf(current) + 1);
   }
   current = file;
@@ -261,10 +281,7 @@ function step(delta, auto = false) {
   if (auto && next === order.length && !enabled('#repeat')) return;
   const file = order[(next + order.length) % order.length];
   loadTrack(file);
-  const list = file.button.closest('.tracks');
-  const row = file.button.parentNode;
-  if (row.offsetTop < list.scrollTop || row.offsetTop + row.offsetHeight > list.scrollTop + list.clientHeight)
-    list.scrollTop = row.offsetTop;
+  if (!auto) file.button.scrollIntoView({ block: 'nearest' });
 }
 
 $('#next').onclick = () => step(1);
@@ -283,10 +300,13 @@ $('.sound input').oninput = event => {
 
 function songs(root, files) {
   $('.count', root.parentElement).textContent = files.length + (files.length === 1 ? ' track' : ' tracks');
+  const numbered = files.every((file, i) => file.title.startsWith(two(i + 1) + ' '));
   files.forEach((file, i) => {
     const row = make('div', '', 'track');
+    if (numbered) file.title = file.title.replace(/^\d+\s+(?=\S)/, '');
     const button = file.button = make('button');
-    button.append(make('span', two(i + 1)), make('span', file.title), make('span', time(file.duration)));
+    button.setAttribute('aria-label', 'Play ' + file.title);
+    button.append(make('span', two(i + 1)), make('span', file.title), make('span', file.duration ? time(file.duration) : ''));
     button.onclick = () => current === file ? music.toggle.click() : loadTrack(file, files);
     row.append(button, download(file));
     $('.tracks', root).append(row);
@@ -336,10 +356,32 @@ function setupTabs(article, tracks, hasVideo) {
   select(hasVideo ? 0 : 1);
 }
 
+function concertCard(folder, group, title, date) {
+  const card = $('#card').content.firstElementChild.cloneNode(true);
+  card.href = '?concert=' + encodeURIComponent(folder);
+  card.date = Date.parse(date);
+  if (isNaN(card.date)) card.date = -Infinity;
+  $('h2', card).textContent = title;
+  $('time', card).textContent = date || 'Date unknown';
+  const preview = $('video', card);
+  const first = group.find(file => file.kind === 'video');
+  preview.onerror = () => preview.poster = group[0].artwork;
+  if (first) {
+    preview.dataset.url = first.url;
+    previews.observe(preview);
+  } else preview.poster = group[0].artwork;
+  return card;
+}
+
 function render(config, catalogue) {
   const groups = new Map();
+  const details = new Map();
   for (const entry of catalogue) {
     const folder = entry.path.includes('/') ? entry.path.split('/')[0] : '';
+    if (entry.kind === 'info') {
+      details.set(folder, entry.details);
+      continue;
+    }
     const defaults = config.concerts?.[folder] || {};
     if (!groups.has(folder)) groups.set(folder, []);
     groups.get(folder).push({
@@ -347,10 +389,21 @@ function render(config, catalogue) {
       chapters: [], ...entry, ...config.files?.[entry.path]
     });
   }
+  const selected = new URLSearchParams(location.search).get('concert');
+  const home = !groups.has(selected);
+  $('.back').hidden = home;
+  const cards = [];
   for (const [folder, group] of groups) {
-    const data = config.concerts?.[folder] || {};
+    if (!home && folder !== selected) continue;
+    const data = { ...config.concerts?.[folder], ...details.get(folder) };
+    const title = data.title || folder.replaceAll('_', ' ') || 'Recordings';
+    if (home) {
+      cards.push(concertCard(folder, group, title, data.date));
+      continue;
+    }
+    document.title = title + ' · ' + config.artist;
     const article = $('#concert').content.firstElementChild.cloneNode(true);
-    $('h1', article).textContent = data.title || folder.replaceAll('_', ' ') || 'Recordings';
+    $('h1', article).textContent = title;
     for (const [name, value] of [['date', data.date], ['pin', data.venue]]) {
       if (!value) continue;
       const item = make('span');
@@ -368,8 +421,13 @@ function render(config, catalogue) {
     setupTabs(article, tracks, videos.length > 0);
     $('#concerts').append(article);
   }
+  if (home) {
+    cards.sort((a, b) => b.date - a.date);
+    $('#concerts').append(make('h1', 'Concerts'), ...cards);
+  }
   all('[data-icon]').forEach(el => icon(el, el.dataset.icon));
   $('#share').href = 'https://polybox.ethz.ch/index.php/s/' + config.share;
+  $('footer').hidden = false;
   $('#status').textContent = groups.size ? '' : 'No recordings yet.';
 }
 

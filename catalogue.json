@@ -1,5 +1,95 @@
 [
   {
+    "path": "Demo_A/Audio/01_Blue_Steps.mp3",
+    "kind": "audio",
+    "title": "01 Blue Steps",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/Demo_A/Audio/01_Blue_Steps.mp3",
+    "size": 9512,
+    "etag": "3352ae286160752cb11a22806290e214"
+  },
+  {
+    "path": "Demo_A/Audio/02_After_Hours.mp3",
+    "kind": "audio",
+    "title": "02 After Hours",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/Demo_A/Audio/02_After_Hours.mp3",
+    "size": 9512,
+    "etag": "92154fbef5d69ae7b5e1f29aeaaa15b9"
+  },
+  {
+    "path": "Demo_A/Part_1.mp4",
+    "kind": "video",
+    "title": "Part 1",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/Demo_A/Part_1.mp4",
+    "size": 16247,
+    "etag": "f064de865337cb102ed33d79bd30a6a2"
+  },
+  {
+    "path": "Demo_A/info.txt",
+    "kind": "info",
+    "title": "info",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/Demo_A/info.txt",
+    "size": 76,
+    "etag": "e69acf0f0764664ae5595f96c0f7883b",
+    "details": {
+      "title": "Midnight Swing (Demo)",
+      "date": "14 March 2026",
+      "venue": "Club 42, Zürich"
+    }
+  },
+  {
+    "path": "Demo_B/Audio/01_Sunrise.mp3",
+    "kind": "audio",
+    "title": "01 Sunrise",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/Demo_B/Audio/01_Sunrise.mp3",
+    "size": 9512,
+    "etag": "2bee57b90c9457373152cd0ca637a337"
+  },
+  {
+    "path": "Demo_B/Audio/02_High_Tide.mp3",
+    "kind": "audio",
+    "title": "02 High Tide",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/Demo_B/Audio/02_High_Tide.mp3",
+    "size": 9512,
+    "etag": "31fcb388b4bbdc6f1ef4a47e36e19c68"
+  },
+  {
+    "path": "Demo_B/Audio/03_Last_Light.mp3",
+    "kind": "audio",
+    "title": "03 Last Light",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/Demo_B/Audio/03_Last_Light.mp3",
+    "size": 9512,
+    "etag": "27d5f5f14ecfe40d214b892b11effb67"
+  },
+  {
+    "path": "Demo_B/Part_1.mp4",
+    "kind": "video",
+    "title": "Part 1",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/Demo_B/Part_1.mp4",
+    "size": 15591,
+    "etag": "bbcb444fee1f5a6b5e442b57a7412e1c"
+  },
+  {
+    "path": "Demo_B/Part_2.mp4",
+    "kind": "video",
+    "title": "Part 2",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/Demo_B/Part_2.mp4",
+    "size": 15650,
+    "etag": "25d5cbbe8e67136273181dd4d9eaf9cf"
+  },
+  {
+    "path": "Demo_B/info.txt",
+    "kind": "info",
+    "title": "info",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/Demo_B/info.txt",
+    "size": 105,
+    "etag": "171d2b4cb33696ca48ec93b02ba49bd4",
+    "details": {
+      "title": "A Summer Evening with the Polyband (Demo)",
+      "date": "20 June 2026",
+      "venue": "Open Air Stage, Winterthur"
+    }
+  },
+  {
     "path": "PiC_december_2026/PiC_part_1.MOV",
     "kind": "video",
     "title": "PiC part 1",
@@ -92,6 +182,19 @@
       }
     ],
     "duration": 2840.388
+  },
+  {
+    "path": "PiC_december_2026/info.txt",
+    "kind": "info",
+    "title": "info",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PiC_december_2026/info.txt",
+    "size": 77,
+    "etag": "4b657524153dbdb6576ad8665b28f118",
+    "details": {
+      "title": "Polyband in Concert",
+      "date": "12 December 2026",
+      "venue": "ETH CAB F21, Zürich"
+    }
   },
   {
     "path": "PiC_december_2026/mp3/All The Things You Are.mp3",
