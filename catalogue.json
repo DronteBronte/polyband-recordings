@@ -1,5 +1,421 @@
 [
   {
+    "path": "FLIK_2026/FLIK.MOV",
+    "kind": "video",
+    "title": "FLIK",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/FLIK.MOV",
+    "size": 2178700622,
+    "etag": "da736ecf75253a511ad936ab2f30ad01",
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Count-in"
+      },
+      {
+        "start": 3.91,
+        "title": "Highlights From Dreamgirls"
+      },
+      {
+        "start": 268.37,
+        "title": "The Incredibles"
+      },
+      {
+        "start": 512.34,
+        "title": "Almost Like Being In Love"
+      },
+      {
+        "start": 650.3,
+        "title": "The Jazz Police"
+      },
+      {
+        "start": 956.61,
+        "title": "And All That Jazz"
+      },
+      {
+        "start": 1214.88,
+        "title": "Charade"
+      },
+      {
+        "start": 1601.77,
+        "title": "Hay Burner"
+      },
+      {
+        "start": 1826.91,
+        "title": "Someday My Prince Will Come"
+      },
+      {
+        "start": 2008.72,
+        "title": "Europa"
+      },
+      {
+        "start": 2369.15,
+        "title": "Heartland"
+      },
+      {
+        "start": 2757.34,
+        "title": "I Like It Like That"
+      },
+      {
+        "start": 2930.07,
+        "title": "Low Country Shuffle"
+      },
+      {
+        "start": 3256.65,
+        "title": "Smooth"
+      },
+      {
+        "start": 3414.41,
+        "title": "The Hip-Hop Bop Stop"
+      },
+      {
+        "start": 3853.93,
+        "title": "Mr Zoot Suit"
+      }
+    ],
+    "duration": 4024.298
+  },
+  {
+    "path": "FLIK_2026/MP3/Almost Like Being In Love.mp3",
+    "kind": "audio",
+    "title": "Almost Like Being In Love",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/Almost%20Like%20Being%20In%20Love.mp3",
+    "size": 5204309,
+    "etag": "e48c19fc5cfa1dd831e3f5185c9c6436",
+    "duration": 130.08
+  },
+  {
+    "path": "FLIK_2026/MP3/And All That Jazz.mp3",
+    "kind": "audio",
+    "title": "And All That Jazz",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/And%20All%20That%20Jazz.mp3",
+    "size": 10241421,
+    "etag": "7c5c3866946db301c5539f7685a613d2",
+    "duration": 256.008
+  },
+  {
+    "path": "FLIK_2026/MP3/Charade.mp3",
+    "kind": "audio",
+    "title": "Charade",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/Charade.mp3",
+    "size": 14833091,
+    "etag": "768931edeb9c618fb3183d18928f620b",
+    "duration": 370.8
+  },
+  {
+    "path": "FLIK_2026/MP3/Europa.mp3",
+    "kind": "audio",
+    "title": "Europa",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/Europa.mp3",
+    "size": 14174531,
+    "etag": "559c7df0f3eb75ac13c3539f1019c14f",
+    "duration": 354.336
+  },
+  {
+    "path": "FLIK_2026/MP3/Hay Burner.mp3",
+    "kind": "audio",
+    "title": "Hay Burner",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/Hay%20Burner.mp3",
+    "size": 8776454,
+    "etag": "313fca762ab2ca659b0ac6a4a6c99675",
+    "duration": 219.384
+  },
+  {
+    "path": "FLIK_2026/MP3/Heartland.mp3",
+    "kind": "audio",
+    "title": "Heartland",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/Heartland.mp3",
+    "size": 15384134,
+    "etag": "ad7bcd28ceed960ec91d99a3eb90883f",
+    "duration": 384.576
+  },
+  {
+    "path": "FLIK_2026/MP3/Highlights From Dreamgirls.mp3",
+    "kind": "audio",
+    "title": "Highlights From Dreamgirls",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/Highlights%20From%20Dreamgirls.mp3",
+    "size": 10265430,
+    "etag": "6133497565a9d8c3cccaaac0ed65ae56",
+    "duration": 256.608
+  },
+  {
+    "path": "FLIK_2026/MP3/I Like It Like That.mp3",
+    "kind": "audio",
+    "title": "I Like It Like That",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/I%20Like%20It%20Like%20That.mp3",
+    "size": 6843984,
+    "etag": "8da87b6c169e26cb0fed7eb787f58721",
+    "duration": 171.072
+  },
+  {
+    "path": "FLIK_2026/MP3/Low Country Shuffle.mp3",
+    "kind": "audio",
+    "title": "Low Country Shuffle",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/Low%20Country%20Shuffle.mp3",
+    "size": 12948624,
+    "etag": "fb069f7c591330fa90285fe07cc6d4a9",
+    "duration": 323.688
+  },
+  {
+    "path": "FLIK_2026/MP3/Mr Zoot Suit.mp3",
+    "kind": "audio",
+    "title": "Mr Zoot Suit",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/Mr%20Zoot%20Suit.mp3",
+    "size": 6060617,
+    "etag": "0a263942adfdfef6f3839758edebeb41",
+    "duration": 151.488
+  },
+  {
+    "path": "FLIK_2026/MP3/Smooth.mp3",
+    "kind": "audio",
+    "title": "Smooth",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/Smooth.mp3",
+    "size": 6079811,
+    "etag": "1df0b759572af3524536a4c48d620183",
+    "duration": 151.968
+  },
+  {
+    "path": "FLIK_2026/MP3/Someday My Prince Will Come.mp3",
+    "kind": "audio",
+    "title": "Someday My Prince Will Come",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/Someday%20My%20Prince%20Will%20Come.mp3",
+    "size": 7099351,
+    "etag": "d66b2ec64333ae9c62c3cc2361962c10",
+    "duration": 177.456
+  },
+  {
+    "path": "FLIK_2026/MP3/The Hip-Hop Bop Stop.mp3",
+    "kind": "audio",
+    "title": "The Hip-Hop Bop Stop",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/The%20Hip-Hop%20Bop%20Stop.mp3",
+    "size": 15200785,
+    "etag": "5b28e3856aa040cfb508ed97bf1b17f5",
+    "duration": 379.992
+  },
+  {
+    "path": "FLIK_2026/MP3/The Incredibles.mp3",
+    "kind": "audio",
+    "title": "The Incredibles",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/The%20Incredibles.mp3",
+    "size": 9150859,
+    "etag": "c602b237a410eb8e8a1ae6e049ba336f",
+    "duration": 228.744
+  },
+  {
+    "path": "FLIK_2026/MP3/The Jazz Police.mp3",
+    "kind": "audio",
+    "title": "The Jazz Police",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/MP3/The%20Jazz%20Police.mp3",
+    "size": 12020299,
+    "etag": "a858b276454cb06996955b93a89bfa6b",
+    "duration": 300.48
+  },
+  {
+    "path": "FLIK_2026/info.txt",
+    "kind": "info",
+    "title": "info",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/FLIK_2026/info.txt",
+    "size": 64,
+    "etag": "eeca1766fc207bc29787c195eca7012e",
+    "details": {
+      "title": "Open Air Cinema",
+      "date": "12 Mai 2026",
+      "venue": "ETH Hönggerberg"
+    }
+  },
+  {
+    "path": "PMTQ_2026/MP3/Almost Like Being In Love.mp3",
+    "kind": "audio",
+    "title": "Almost Like Being In Love",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/MP3/Almost%20Like%20Being%20In%20Love.mp3",
+    "size": 5865714,
+    "etag": "852582474bf5d4c95323fa7d76a0490b",
+    "duration": 146.616
+  },
+  {
+    "path": "PMTQ_2026/MP3/And All That Jazz.mp3",
+    "kind": "audio",
+    "title": "And All That Jazz",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/MP3/And%20All%20That%20Jazz.mp3",
+    "size": 10260586,
+    "etag": "b85237fc3b01668bda058b519ce7ec1e",
+    "duration": 256.488
+  },
+  {
+    "path": "PMTQ_2026/MP3/Blue Skies.mp3",
+    "kind": "audio",
+    "title": "Blue Skies",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/MP3/Blue%20Skies.mp3",
+    "size": 4679139,
+    "etag": "a9b7c8df43f10c87088fa4e133dc6833",
+    "duration": 116.952
+  },
+  {
+    "path": "PMTQ_2026/MP3/Chega De Saudade.mp3",
+    "kind": "audio",
+    "title": "Chega De Saudade",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/MP3/Chega%20De%20Saudade.mp3",
+    "size": 9400425,
+    "etag": "35d57136dc549bf2cb7a09821b52e5bc",
+    "duration": 234.984
+  },
+  {
+    "path": "PMTQ_2026/MP3/Downtown Tango.mp3",
+    "kind": "audio",
+    "title": "Downtown Tango",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/MP3/Downtown%20Tango.mp3",
+    "size": 9039463,
+    "etag": "7ed0f53b850aa1f3950023aede328ae3",
+    "duration": 225.96
+  },
+  {
+    "path": "PMTQ_2026/MP3/Heartland.mp3",
+    "kind": "audio",
+    "title": "Heartland",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/MP3/Heartland.mp3",
+    "size": 13558179,
+    "etag": "8823183c51819b2ebee9fee81579c8ce",
+    "duration": 338.928
+  },
+  {
+    "path": "PMTQ_2026/MP3/I Like It Like That.mp3",
+    "kind": "audio",
+    "title": "I Like It Like That",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/MP3/I%20Like%20It%20Like%20That.mp3",
+    "size": 7067628,
+    "etag": "a99fe73054e665d1b15d5465650548fe",
+    "duration": 176.664
+  },
+  {
+    "path": "PMTQ_2026/MP3/Let It Go.mp3",
+    "kind": "audio",
+    "title": "Let It Go",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/MP3/Let%20It%20Go.mp3",
+    "size": 11216739,
+    "etag": "350419d44250423f42df9802e43514a2",
+    "duration": 280.392
+  },
+  {
+    "path": "PMTQ_2026/MP3/Mr. Zoot Suit.mp3",
+    "kind": "audio",
+    "title": "Mr. Zoot Suit",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/MP3/Mr.%20Zoot%20Suit.mp3",
+    "size": 6295782,
+    "etag": "821782f0ad6f55fa614eecd5a4dc1051",
+    "duration": 157.368
+  },
+  {
+    "path": "PMTQ_2026/MP3/Mueva Los Huesos.mp3",
+    "kind": "audio",
+    "title": "Mueva Los Huesos",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/MP3/Mueva%20Los%20Huesos.mp3",
+    "size": 11250345,
+    "etag": "3b72823306035c629e323fb85b08cf6a",
+    "duration": 281.232
+  },
+  {
+    "path": "PMTQ_2026/MP3/Seven Steps To Heaven.mp3",
+    "kind": "audio",
+    "title": "Seven Steps To Heaven",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/MP3/Seven%20Steps%20To%20Heaven.mp3",
+    "size": 11635311,
+    "etag": "5d984d7e47f841a35b5b5db76e864e02",
+    "duration": 290.856
+  },
+  {
+    "path": "PMTQ_2026/MP3/Some Day My Prince.mp3",
+    "kind": "audio",
+    "title": "Some Day My Prince",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/MP3/Some%20Day%20My%20Prince.mp3",
+    "size": 6090347,
+    "etag": "5091f4760c2bf231b7899e6f34dc6576",
+    "duration": 152.232
+  },
+  {
+    "path": "PMTQ_2026/MP3/The Look of Love.mp3",
+    "kind": "audio",
+    "title": "The Look of Love",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/MP3/The%20Look%20of%20Love.mp3",
+    "size": 8053546,
+    "etag": "3c742db8e2b2656157dc53ae047fd9e7",
+    "duration": 201.312
+  },
+  {
+    "path": "PMTQ_2026/PMTQ.MOV",
+    "kind": "video",
+    "title": "PMTQ",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/PMTQ.MOV",
+    "size": 923679151,
+    "etag": "a2d95731008318abe1192323b01ad3d5",
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "I Like It Like That"
+      },
+      {
+        "start": 203.8,
+        "title": "Mueva Los Huesos"
+      },
+      {
+        "start": 519.45,
+        "title": "Blue Skies"
+      },
+      {
+        "start": 673.85,
+        "title": "And All That Jazz"
+      },
+      {
+        "start": 965.15,
+        "title": "Almost Like Being In Love"
+      },
+      {
+        "start": 1146.32,
+        "title": "Chega De Saudade"
+      },
+      {
+        "start": 1413.72,
+        "title": "Downtown Tango"
+      },
+      {
+        "start": 1665.85,
+        "title": "Mr. Zoot Suit"
+      },
+      {
+        "start": 1862.42,
+        "title": "Some Day My Prince"
+      },
+      {
+        "start": 2050.88,
+        "title": "Seven Steps To Heaven"
+      },
+      {
+        "start": 2367.15,
+        "title": "Let It Go"
+      },
+      {
+        "start": 2685.25,
+        "title": "The Look of Love"
+      },
+      {
+        "start": 2932.32,
+        "title": "Heartland"
+      }
+    ],
+    "duration": 3309.842
+  },
+  {
+    "path": "PMTQ_2026/info.txt",
+    "kind": "info",
+    "title": "info",
+    "url": "https://polybox.ethz.ch/public.php/dav/files/ATMDGogqYQ8Ft9B/PMTQ_2026/info.txt",
+    "size": 87,
+    "etag": "36c121f70fa73608e5d299607ef01529",
+    "details": {
+      "title": "Polyband meets Tanzquotient",
+      "date": "14 November 2026",
+      "venue": "ETH CAB F21, Zürich"
+    }
+  },
+  {
     "path": "PiC_december_2026/PiC_part_1.MOV",
     "kind": "video",
     "title": "PiC part 1",
